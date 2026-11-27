@@ -10,6 +10,12 @@
 
 Публичный репозиторий `manf-diagnocar-showcase` содержит описание проекта, архитектуру, документ с деревом приватной реализации и самостоятельный синтетический пример. **Исходники приложения и их история хранятся в private-репозитории `manf-diagnocar`.** Рабочие документы, официальные каталоги, материалы прогонов, персональные данные, адреса сервисов и детали закрытого контура не разглашаются.
 
+## Engineering snapshot
+
+Team research prototype for tool-assisted vehicle diagnostics. The backend validates telemetry and runs a five-stage workflow. The evaluation harness compares a multi-agent workflow with a single-model baseline. The public example uses synthetic inputs.
+
+[Applied AI engineering portfolio](https://github.com/xn0n/python-toolbox/blob/main/PORTFOLIO.md)
+
 ## Задача проекта
 
 Диагностическое обращение редко сводится к одному коду ошибки. Нужно проверить телеметрию, учесть применимость знаний к автомобилю, отделить наблюдения от предположений и дать специалисту основания для следующей проверки. MANF-DiagnoCAR организует эти шаги и сохраняет связь результата с версией исходного случая.
